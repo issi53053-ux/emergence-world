@@ -1,7 +1,7 @@
 {
   "version": "0.13.2",
-  "zipUrl": "",
-  "sha256": "",
+  "zipUrl": "https://github.com/issi53053-ux/emergence-world/releases/download/v0.13.2/Emergence%20World-0.13.2-arm64-mac.zip",
+  "sha256": "990917a89e5f08e2a87fa800293d8235c8cec243433e9a03ade44c6b57cc2953",
   "publishedAt": "2026-08-20",
   "releaseNotes": "自動アップデート機能を追加"
 }
